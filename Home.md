@@ -1,4 +1,5 @@
 Welcome to the Teams_AHK_GlobalShorcuts wiki!
+
 Source: https://greiginsydney.com/make-microsoft-teams-shortcuts-global/
 My intent, rather than using this with Stream deck is to use it with Matric and the Android or iOS app and an old phone. 
 I will also be integrating mütesync so that at least the mute button is synced with the actual mute status in Teams. If I can find a way to do the same for video I will incorporate that. Reddit thread for that methodology:
